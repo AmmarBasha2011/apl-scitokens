@@ -1,0 +1,20 @@
+{
+  "name": "scitokens",
+  "package": "scitokens",
+  "version": "1.0.0",
+  "title": "مكتبة scitokens — مكتبة scitokens للغة APL للغة APL",
+  "description": "مكتبة scitokens للغة APL. كلمات عربية للغة APL تلف حزمة scitokens.",
+  "entry": "scitokens_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scitokens"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scitokens"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scitokens"
+}
